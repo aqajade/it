@@ -1,0 +1,5 @@
+# Mengabaikan folder .rahasia di root proyek
+/.rahasia/
+
+# ATAU mengabaikan semua folder bernama .rahasia di mana saja
+.rahasia/
