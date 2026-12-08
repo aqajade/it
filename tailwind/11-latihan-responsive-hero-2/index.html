@@ -17,72 +17,67 @@
       @theme {
         --font-sans: "Inter", sans-serif;
       }
-    </style> 
+    </style>
 
-<script type="module">
-  // SELEKTOR ELEMENT
-  const toggleMenu = document.getElementById("toggleMenu");
-  const mobileMenu = document.querySelector("#mobileMenu");
-  const menuOverlay = document.querySelector("#menuOverlay");
+    <script type="module">
+      // SELEKTOR ELEMENT
+      const toggleMenu = document.getElementById("toggleMenu");
+      const mobileMenu = document.querySelector("#mobileMenu");
+      const menuOverlay = document.querySelector("#menuOverlay");
 
-  // FUNCTION OPEN MENU
-  function openMenu() {
-    mobileMenu.classList.remove(
-      "opacity-0",
-      "pointer-events-none",
-      "translate-x-full"
-    );
-    menuOverlay.classList.remove("opacity-0", "pointer-events-none");
-    toggleMenu.setAttribute("aria-expanded", "true");
-    toggleMenu.setAttribute("aria-label", "close menu");
-  }
+      // FUNCTION OPEN MENU
+      function openMenu() {
+        mobileMenu.classList.remove(
+          "opacity-0",
+          "pointer-events-none",
+          "translate-x-full",
+        );
+        menuOverlay.classList.remove("opacity-0", "pointer-events-none");
+        toggleMenu.setAttribute("aria-expanded", "true");
+        toggleMenu.setAttribute("aria-label", "close menu");
+      }
 
-  // FUNCTION CLOSE MENU
-  function closeMenu() {
-    mobileMenu.classList.add(
-      "opacity-0",
-      "pointer-events-none",
-      "translate-x-full"
-    );
-    menuOverlay.classList.add("opacity-0", "pointer-events-none");
-    toggleMenu.setAttribute("aria-expanded", "false");
-    toggleMenu.setAttribute("aria-label", "open menu");
-  }
+      // FUNCTION CLOSE MENU
+      function closeMenu() {
+        mobileMenu.classList.add(
+          "opacity-0",
+          "pointer-events-none",
+          "translate-x-full",
+        );
+        menuOverlay.classList.add("opacity-0", "pointer-events-none");
+        toggleMenu.setAttribute("aria-expanded", "false");
+        toggleMenu.setAttribute("aria-label", "open menu");
+      }
 
-  // EVENT HAMBURGER
-  toggleMenu.addEventListener("click", () => {
-    const isOpen =
-      toggleMenu.getAttribute("aria-expanded") === "true";
-    if (isOpen) {
-      closeMenu();
-    } else {
-      openMenu();
-    }
-  });
+      // EVENT HAMBURGER
+      toggleMenu.addEventListener("click", () => {
+        const isOpen = toggleMenu.getAttribute("aria-expanded") === "true";
+        if (isOpen) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
 
+      // EVENT OVERLAY
+      menuOverlay.addEventListener("click", () => {
+        closeMenu();
+      });
 
-  // EVENT OVERLAY
-  menuOverlay.addEventListener("click", () => {
-    closeMenu();
-  });
+      // EVENT NAV LINK
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          closeMenu();
+        });
+      });
 
-  // EVENT NAV LINK
-  mobileMenu.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      closeMenu();
-    });
-  });
-
-  // EVENT RESIZE
-  window.addEventListener("resize", () => {
-
-    if (window.innerWidth >= 1024) {
-      closeMenu();
-    }
-  });
-
-</script>
-
+      // EVENT RESIZE
+      window.addEventListener("resize", () => {
+        if (window.innerWidth >= 1024) {
+          closeMenu();
+        }
+      });
+    </script>
   </head>
   <!-- 
   Casing dalam pemrograman:
@@ -92,7 +87,10 @@
   -->
   <body class="relative h-screen bg-[#030923]">
     <!-- OVERLAY -->
-    <div id="menuOverlay" class="fixed inset-0 z-40 bg-[#030923] opacity-0 transition duration-300 lg:opacity-0"></div>
+    <div
+      id="menuOverlay"
+      class="fixed inset-0 z-40 bg-[#030923] opacity-0 transition duration-300 lg:opacity-0"
+    ></div>
     <!-- HEADER -->
     <header
       class="z-50 mx-auto fixed w-full h-fit lg:h-18.25 mt-[clamp(29px,19.2407px+2.4833vw,55px)]"
@@ -142,7 +140,10 @@
           >
 
           <!-- HAMBURGER BUTTON -->
-          <button id="toggleMenu" class="z-50 lg:hidden focus:outline-none w-5.25 h-2.75">
+          <button
+            id="toggleMenu"
+            class="z-50 lg:hidden focus:outline-none w-5.25 h-2.75"
+          >
             <img
               class="lg:hidden"
               aria-label="Open menu"
@@ -157,47 +158,54 @@
     <!-- HERO -->
     <section class="h-[clamp(881px,840.4613px+10.3152vw,989px)]">
       <!-- HEADER TEXT -->
-      <div class="text-white text-center pt-23 flex flex-col space-y-[-18px]">
+      <div
+        class="text-white text-center pt-[clamp(92px,51.4613px+10.3152vw,200px)] flex flex-col space-y-[-18px]"
+      >
         <p class="font-semibold text-[18px]">CREATE 3D AI GENERATED</p>
         <h1 class="font-semibold text-[87px]">OBJECT</h1>
       </div>
 
       <!-- IMG CONTAINER-->
-      <img 
-        class="absolute w-full z-30 top-95 left-1/2 translate-y-[-50%] translate-x-[-50%]"
+      <img
+        class="absolute w-full z-30 top-[clamp(380px,353.7249px+6.6858vw,450px)] left-1/2 translate-y-[-50%] translate-x-[-50%]"
         src="./assets/images/effect-mobile.png"
         alt="effect"
       />
-      <img  
-        class="absolute top-55 size-85.75 left-1/2 translate-x-[-50%]"
+      <img
+        class="absolute top-[clamp(220px,189.9713px+7.6409vw,300px)] size-85.75 left-1/2 translate-x-[-50%]"
         src="./assets/images/object.png"
         alt="object"
       />
-      <!-- CONTENT TEXT -->    
-      <p class="pt-85 font-sans text-white text-center uppercase text-[14px]"> 
+      <!-- CONTENT TEXT -->
+      <p class="pt-85 font-sans text-white text-center uppercase text-[14px]">
         Lorem ipsum dolor sit amet, consectetur <br />
         adipiscing elit, sed do eiusmod tempor <br />
         incididunt ut labore et dolore magna aliqua.
       </p>
 
       <!-- BUTTONS -->
-      <div class="w-full pt-6 flex items-center justify-center gap-5">   
+      <div class="w-full pt-6 flex items-center justify-center gap-5">
         <!-- SIGN UP -->
         <a
           class="w-56 h-15 bg-white grid place-items-center rounded-full font-semibold text-[20px] outline outline-6 outline-white/15"
           href=""
           >SIGN UP</a
         >
-        <!-- CALL -->  
-        <a class="flex rounded-full grid place-items-center bg-white size-15  outline outline-6 outline-white/15" href="">
-          <img src="./assets/icons/phone.png" alt="call">
-        </a> 
+        <!-- CALL -->
+        <a
+          class="flex rounded-full grid place-items-center bg-white size-15 outline outline-6 outline-white/15"
+          href=""
+        >
+          <img src="./assets/icons/phone.png" alt="call" />
+        </a>
       </div>
 
       <!-- SCROLL ICON -->
-      <div class="w-9.25 h-10.25 bg-linear-to-b from-white/5 to-white/50 mt-6 mx-auto rounded-full grid place-items-center">
-        <img src="./assets/icons/arrow.png" alt="">
-      </div>   
+      <div
+        class="w-9.25 h-10.25 bg-linear-to-b from-white/5 to-white/50 mt-6 mx-auto rounded-full grid place-items-center"
+      >
+        <img src="./assets/icons/arrow.png" alt="" />
+      </div>
     </section>
   </body>
 </html>
