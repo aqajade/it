@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- tailwind offline -->
+    <link rel="stylesheet" href="../src/output.css" />
+    <!-- tailwind online -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- inline style tailwind x google fonts u/ nimpa font bawaan tailwind -->
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Inter", sans-serif;
+      }
+    </style>
+    <!-- js -->
+    <script src="index.js" defer></script>
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+  </head>
+  <body class="relative h-500 bg-black">
+    <!-- HEADER -->
+    <header class="fixed bg-blue-500 w-full flex justify-between px-3"> 
+      <!-- LOGO -->
+      <a class="flex items-center gap-1 text-white">
+        <i class="fa-solid fa-paper-plane text-xs"></i>
+        <h2>Reza</h2>
+      </a>
+      <!-- NAV MENU -->
+      <nav class="md:flex md:static bg-amber-300 absolute top-[200%] mx-auto w-[calc(100%-(2*3*4px))] md:w-fit">    
+        <ul class="flex-col md:flex-row items-start md:items-center flex gap-4 text-left text-xs">       
+          <li><a href="">Projects</a></li> 
+          <li><a href="">Freebies</a></li> 
+        </ul>
+      </nav>
+      <!-- HAMBURGER -->
+      <button class="">
+        <i class="fa-solid fa-bars text-white"></i>
+      </button>
+      <!-- CONTACT BUTTON otw hidden md static -->
+      <a class="absolute w-[calc(100%-(2*3*4px))] rounded-lg mx-auto top-[calc(200%+(70px))] bg-amber-600 text-white text-center"  href="">Connect with Me</a>       
+    </header>  
+  </body>
+</html>
+<!-- dorong otomatis px-3 dg variable & button dependen dg nav saat mobile -->
