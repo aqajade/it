@@ -23,7 +23,9 @@
     />
   </head>
   <body class="relative h-500 bg-black">
-    <!-- HEADER -->
+    <!-- OVERLAY (coding tampilan terakhir) -->
+    <div class="h-full bg-red-200 fixed inset-0"></div>
+    <!-- HEADER --> 
     <header class="fixed bg-blue-500 w-full flex justify-between px-3"> 
       <!-- LOGO -->
       <a class="flex items-center gap-1 text-white">
@@ -38,11 +40,11 @@
         </ul>
       </nav>
       <!-- HAMBURGER -->
-      <button class="">
+      <button id="toggleMenu" class="">
         <i class="fa-solid fa-bars text-white"></i>
-      </button>
-      <!-- CONTACT BUTTON otw hidden md static -->
-      <a class="absolute w-[calc(100%-(2*3*4px))] rounded-lg mx-auto top-[calc(200%+(70px))] bg-amber-600 text-white text-center"  href="">Connect with Me</a>       
+      </button> 
+      <!-- CONTACT BUTTON otw hidden md static -->              
+      <a class="absolute top-[calc(200%+(70px))] w-[calc(100%-(2*3*4px))] mx-auto md:mx-0 md:static md:flex md:w-fit md:px-2 text-xs items-center rounded-lg  bg-amber-600 text-white text-center"  href="">Connect with Me</a>       
     </header>  
   </body>
 </html>
