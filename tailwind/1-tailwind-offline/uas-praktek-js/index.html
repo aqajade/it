@@ -24,7 +24,10 @@
   </head>
   <body class="relative h-500 bg-black">
     <!-- OVERLAY (coding tampilan terakhir) -->
-    <div class="h-full bg-red-200 fixed inset-0"></div>
+    <!-- HILANG TIMBUL -->
+    <!-- <div id="menuOverlay" class="md:opacity-0 duration-200 h-full bg-red-200 fixed inset-0"></div> -->
+    <!-- TRANSLATE -->
+    <div id="menuOverlay" class="translate-x-full duration-200 h-full bg-red-200 fixed inset-0"></div>
     <!-- HEADER --> 
     <header class="fixed bg-blue-500 w-full flex justify-between px-3"> 
       <!-- LOGO -->
@@ -32,19 +35,18 @@
         <i class="fa-solid fa-paper-plane text-xs"></i>
         <h2>Reza</h2>
       </a>
-      <!-- NAV MENU -->
-      <nav class="md:flex md:static bg-amber-300 absolute top-[200%] mx-auto w-[calc(100%-(2*3*4px))] md:w-fit">    
+      <nav id="mobileMenu" class="hidden md:flex md:static bg-amber-300 absolute top-[200%] mx-auto w-[calc(100%-(2*3*4px))] md:w-fit">    
         <ul class="flex-col md:flex-row items-start md:items-center flex gap-4 text-left text-xs">       
           <li><a href="">Projects</a></li> 
           <li><a href="">Freebies</a></li> 
         </ul>
       </nav>
       <!-- HAMBURGER -->
-      <button id="toggleMenu" class="">
+      <button id="hamburgerMenu" class="md:hidden">
         <i class="fa-solid fa-bars text-white"></i>
       </button> 
-      <!-- CONTACT BUTTON otw hidden md static -->              
-      <a class="absolute top-[calc(200%+(70px))] w-[calc(100%-(2*3*4px))] mx-auto md:mx-0 md:static md:flex md:w-fit md:px-2 text-xs items-center rounded-lg  bg-amber-600 text-white text-center"  href="">Connect with Me</a>       
+      <!-- CONTACT BUTTON otw hidden md static -->               
+      <a class="hidden absolute top-[calc(200%+(70px))] w-[calc(100%-(2*3*4px))] mx-auto md:mx-0 md:static md:flex md:w-fit md:px-2 text-xs items-center rounded-lg  bg-amber-600 text-white text-center"  href="">Connect with Me</a>       
     </header>  
   </body>
 </html>
