@@ -14,6 +14,7 @@ const menuOverlay = document.querySelector("#menuOverlay");
 // FUNCTION OPEN MENU
 function toggleMenu() {
   menuOverlay.classList.toggle("translate-x-full");
+  mobileMenu.classList.toggle("translate-x-[calc(100%+(3*4px))]");
 }
 
 hamburgerMenu.addEventListener("click", () => {
